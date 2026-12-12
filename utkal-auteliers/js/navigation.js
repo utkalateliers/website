@@ -242,7 +242,7 @@ document.addEventListener('DOMContentLoaded', () => {
           loginDemoNotice.innerHTML = `
             <h4 style="font-size: 1.15rem; margin-bottom: 0.35rem;">Demo Portal Preview</h4>
             <p style="font-size: 0.86rem; color: var(--text-secondary); line-height: 1.6;">
-              Credentials validated for <strong>${safeId}</strong> in local browser preview mode. Live project portal authentication requires connecting your backend service. For active client inquiries, contact <a href="mailto:contact@utkalateliers.com" style="color:var(--accent); text-decoration:underline;">contact@utkalateliers.com</a> or call <a href="tel:+919437000000" style="color:var(--accent); text-decoration:underline;">+91 94370 00000</a>.
+              Credentials validated for <strong>${safeId}</strong> in local browser preview mode. Live project portal authentication requires connecting your backend service. For active client inquiries, contact <a href="mailto:contact@utkalateliers.com" style="color:var(--accent); text-decoration:underline;">contact@utkalateliers.com</a> or call <a href="tel:+919090005041" style="color:var(--accent); text-decoration:underline;">+91 94370 00000</a>.
             </p>
           `;
           loginDemoNotice.classList.add('show');
